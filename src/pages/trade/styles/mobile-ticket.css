@@ -464,10 +464,7 @@
   .tt-ticket-sheet .tt-account-foot {
     display: none;
   }
-  .tt-root .tt-chart-periods {
-    visibility: hidden;
-    position: absolute;
-  }
+  .tt-root .tt-chart-periods { padding-block: 2px; }
 }
 
 .tt-tab-select { display: none; }

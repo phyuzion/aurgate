@@ -1,6 +1,6 @@
 import { hrefFor } from '../../paths'
 import { useEffect, useRef, useState } from 'react'
-import { ArrowUpRight, LifeBuoy, Megaphone, MoveUpRight, X } from 'lucide-react'
+import { ArrowUpRight, LifeBuoy, Megaphone, X } from 'lucide-react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { Button, IconButton, Modal } from '../../ui'
 import { settingsPages } from './settingsPages'

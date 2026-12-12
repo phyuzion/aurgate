@@ -14,7 +14,7 @@
 }
 .pfaq-hub {
   background: #09090b;
-  font-family: 'Faq Instrument Sans', Arial, sans-serif;
+  font-family: 'Instrument Sans Variable', Arial, sans-serif;
 }
 .pfaq-hub > header {
   padding: 112px 16px 64px;
@@ -30,7 +30,7 @@
 }
 .pfaq-hub > header > h1 {
   margin: 8px 0 24px;
-  font-family: 'Faq Instrument Serif', Georgia, serif;
+  font-family: 'Instrument Serif', Georgia, serif;
   font-weight: 400;
   font-size: clamp(36px, 6vw, 64px);
   line-height: 1;
@@ -200,7 +200,7 @@
 .pfaq-collection h1 {
   color: #fafafa;
   font:
-    700 30px/36px 'Faq Open Runde',
+    700 30px/36px 'Instrument Sans Variable',
     sans-serif;
   letter-spacing: 0;
 }
@@ -218,7 +218,7 @@
 .pfaq-group h2 {
   margin: 0 0 12px;
   font:
-    700 18px/28px 'Faq Open Runde',
+    700 18px/28px 'Instrument Sans Variable',
     sans-serif;
 }
 .pfaq-accordions {
@@ -244,7 +244,7 @@
   color: #e4e4e7;
   background: transparent;
   font:
-    500 14px/20px 'Faq Open Runde',
+    500 14px/20px 'Instrument Sans Variable',
     sans-serif;
   scroll-margin: 100px 0 18px;
 }

@@ -13,7 +13,8 @@
   --paper: var(--card);
   --line: var(--edge);
 }
-html[data-design], html[data-design] :is(body, .propp-app, .pfaq, #site-scroll, .tt-root, .mobile-catalogue) {
+html[data-design],
+html[data-design] :is(body, .propp-app, .pfaq, #site-scroll, .tt-root, .mobile-catalogue) {
   background: var(--base) !important;
   color: var(--ink);
   font-family: 'Instrument Sans Variable', system-ui, sans-serif;
@@ -29,12 +30,35 @@ html[data-design] :is(.announcement, .ps-promo) {
   border-color: var(--edge);
   color: var(--muted);
 }
-html[data-design] :is(.announcement button, .ps-promo a, .ps-promo button, .nav-pages a.active,
-  .nav-pages a:hover, .mobile-tabs .active, .pfaq-hub > header > p, .cg-feature h2, .cg-max strong) {
+html[data-design]
+  :is(
+    .announcement button,
+    .ps-promo a,
+    .ps-promo button,
+    .nav-pages a.active,
+    .nav-pages a:hover,
+    .mobile-tabs .active,
+    .pfaq-hub > header > p,
+    .cg-feature h2,
+    .cg-max strong
+  ) {
   color: var(--accent);
 }
-html[data-design] :is(.nav-account, .nav-popover, .panel, .modal, .home-actions a, .dash-card-body,
-  .cg-options, .mc-product, .pfaq-search input, .pfaq-card, .pfaq-results, .cg-table .cg-group td) {
+html[data-design]
+  :is(
+    .nav-account,
+    .nav-popover,
+    .panel,
+    .modal,
+    .home-actions a,
+    .dash-card-body,
+    .cg-options,
+    .mc-product,
+    .pfaq-search input,
+    .pfaq-card,
+    .pfaq-results,
+    .cg-table .cg-group td
+  ) {
   color: var(--ink);
   background: var(--card);
   border-color: var(--edge);
@@ -46,10 +70,18 @@ html[data-design] :is(.cg-intro h1, .pfaq-hub > header > h1) {
   background: none;
   font-family: var(--display);
   font-weight: var(--weight);
-  letter-spacing: -.045em;
+  letter-spacing: -0.045em;
 }
-html[data-design] :is(.cg-feature, .cg-table .cg-max, .mc-product.mc-selected,
-  .pfaq-icon, .nav-avatar, .pfaq-card:hover, .cg-options button:hover) {
+html[data-design]
+  :is(
+    .cg-feature,
+    .cg-table .cg-max,
+    .mc-product.mc-selected,
+    .pfaq-icon,
+    .nav-avatar,
+    .pfaq-card:hover,
+    .cg-options button:hover
+  ) {
   color: var(--accent);
   background: var(--tint);
   border-color: var(--keyline);
@@ -61,51 +93,102 @@ html[data-design] .cg-feature {
   isolation: isolate;
 }
 .cg-feature::before {
-  content:'';
-  position:absolute;
-  inset:0;
-  z-index:-1;
-  background:repeating-radial-gradient(ellipse 35% 140% at 55% 165%, transparent 0 9px, var(--accent) 10px, transparent 11px);
-  mask-image:linear-gradient(100deg,transparent 33%, black 58%, transparent 95%);
-  opacity:.3;
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: repeating-radial-gradient(
+    ellipse 35% 140% at 55% 165%,
+    transparent 0 9px,
+    var(--accent) 10px,
+    transparent 11px
+  );
+  mask-image: linear-gradient(100deg, transparent 33%, black 58%, transparent 95%);
+  opacity: 0.3;
 }
-html[data-design] :is(.cg-intro p, .cg-feature p, .cg-highlights small, .cg-capital,
-  .cg-table small, .cg-options button, .pfaq-card-text > span, .mc-intro, .mc-rules dt) {
+html[data-design]
+  :is(
+    .cg-intro p,
+    .cg-feature p,
+    .cg-highlights small,
+    .cg-capital,
+    .cg-table small,
+    .cg-options button,
+    .pfaq-card-text > span,
+    .mc-intro,
+    .mc-rules dt
+  ) {
   color: var(--muted);
 }
-html[data-design] .cg-table :is(th, td).cg-max { color:var(--ink); background:var(--tint); border-color:var(--edge) }
-html[data-design] .cg-table tr > :not(.cg-max) { border-color:var(--edge) }
-html[data-design] .cg-badge {
-  background:var(--card);
-  color:var(--ink);
-  border-color:var(--edge);
-  border-radius:var(--curve);
-  font-weight:600;
-  font-style:normal;
+html[data-design] .cg-table :is(th, td).cg-max {
+  color: var(--ink);
+  background: var(--tint);
+  border-color: var(--edge);
 }
-html[data-design] :is(.cg-max, .mc-selected) .cg-badge {color:var(--accent);border-color:var(--keyline)}
-html[data-design] :is(.cg-options button[aria-selected=true], .cg-feature button, .cg-max .cg-cta, .mc-submit,
-   .home-actions a:first-child, .ph-signup, .button-primary) {
+html[data-design] .cg-table tr > :not(.cg-max) {
+  border-color: var(--edge);
+}
+html[data-design] .cg-badge {
+  background: var(--card);
+  color: var(--ink);
+  border-color: var(--edge);
+  border-radius: var(--curve);
+  font-weight: 600;
+  font-style: normal;
+}
+html[data-design] :is(.cg-max, .mc-selected) .cg-badge {
+  color: var(--accent);
+  border-color: var(--keyline);
+}
+html[data-design]
+  :is(
+    .cg-options button[aria-selected='true'],
+    .cg-feature button,
+    .cg-max .cg-cta,
+    .mc-submit,
+    .home-actions a:first-child,
+    .ph-signup,
+    .button-primary
+  ) {
   background: var(--accent);
   color: var(--base);
   border-radius: var(--curve);
   font-weight: 650;
 }
-html[data-design] .cg-cta {border-radius:var(--curve)}
-html[data-design] td:not(.cg-max) .cg-cta { background:var(--card); color:var(--ink); outline:1px solid var(--edge) }
-html[data-design] .mc-product input:checked {border-color:var(--accent)}
-html[data-design] .cg-capital meter::-webkit-meter-bar {background:var(--edge)}
-html[data-design] .cg-capital meter::-webkit-meter-optimum-value {background:var(--accent)}
-html[data-design] .cg-addon input:checked {background:var(--accent)}
-html[data-design] :is(.cg-feature button,.mc-submit,.cg-cta,.home-actions a,.ph-signup):hover {filter:brightness(1.12)}
+html[data-design] .cg-cta {
+  border-radius: var(--curve);
+}
+html[data-design] td:not(.cg-max) .cg-cta {
+  background: var(--card);
+  color: var(--ink);
+  outline: 1px solid var(--edge);
+}
+html[data-design] .mc-product input:checked {
+  border-color: var(--accent);
+}
+html[data-design] .cg-capital meter::-webkit-meter-bar {
+  background: var(--edge);
+}
+html[data-design] .cg-capital meter::-webkit-meter-optimum-value {
+  background: var(--accent);
+}
+html[data-design] .cg-addon input:checked {
+  background: var(--accent);
+}
+html[data-design] :is(.cg-feature button, .mc-submit, .cg-cta, .home-actions a, .ph-signup):hover {
+  filter: brightness(1.12);
+}
 html[data-design] .tt-root {
   --tt-surface: var(--card);
   --tt-edge: var(--edge);
   --tt-muted: var(--muted);
 }
 html[data-design] :is(.tt-card, .tt-chart-shell, .tt-strip, .tt-root .chart-slot) {
-  border-radius:var(--curve);
-  background:var(--card);
-  border-color:var(--edge);
+  border-radius: var(--curve);
+  background: var(--card);
+  border-color: var(--edge);
 }
-html[data-design] .tt-tabs [aria-selected=true] {color:var(--accent);border-color:var(--accent)}
+html[data-design] .tt-tabs [aria-selected='true'] {
+  color: var(--accent);
+  border-color: var(--accent);
+}

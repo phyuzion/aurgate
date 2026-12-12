@@ -7,7 +7,6 @@ import {
   Check,
   ChevronDown,
   CodeXml,
-  Copy,
   Languages,
   Menu,
   X,
@@ -117,7 +116,8 @@ function MobileMenu({ tr, close }) {
         close()
       }}
       onClick={(event) => {
-        if (event.target === ref.current && event.clientX < ref.current.getBoundingClientRect().left) close()
+        if (event.target === ref.current && event.clientX < ref.current.getBoundingClientRect().left)
+          close()
       }}
     >
       <h2 id="ph-drawer-title" className="sr-only">
@@ -148,25 +148,22 @@ function MobileMenu({ tr, close }) {
         ))}
       </nav>
       <div className="ph-drawer-account">
-        <a className="ph-signup" href={hrefFor("/challenges?size=0")}>
+        <a className="ph-signup" href={hrefFor('/challenges?size=0')}>
           Start demo
         </a>
-        <a href={hrefFor("/dashboard")}>Workspace</a>
+        <a href={hrefFor('/dashboard')}>Workspace</a>
       </div>
     </dialog>
   )
 }
 
-export function PublicHeader({ promo = true }) {
+export function PublicHeader() {
   const [menu, setMenu] = useState('')
   const [mobile, setMobile] = useState(false)
-  const [copied, setCopied] = useState(false)
   const ref = useRef(null)
   const menuTimer = useRef(null)
-  const copyTimer = useRef(null)
   const locale = publicLocale()
   const tr = (text) => translations[locale]?.[text] || text
-
 
   useEffect(() => {
     function dismiss(event) {
@@ -179,7 +176,6 @@ export function PublicHeader({ promo = true }) {
       document.removeEventListener('pointerdown', dismiss)
       document.removeEventListener('keydown', dismiss)
       clearTimeout(menuTimer.current)
-      clearTimeout(copyTimer.current)
     }
   }, [])
   function scheduleMenu(value, delay) {
@@ -259,10 +255,10 @@ export function PublicHeader({ promo = true }) {
               </div>
             )}
           </div>
-          <a className="ph-login" href={hrefFor("/dashboard")}>
+          <a className="ph-login" href={hrefFor('/dashboard')}>
             Workspace
           </a>
-          <a className="ph-signup" href={hrefFor("/challenges?size=0")}>
+          <a className="ph-signup" href={hrefFor('/challenges?size=0')}>
             Start demo
           </a>
         </div>

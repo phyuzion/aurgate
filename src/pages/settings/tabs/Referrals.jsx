@@ -22,8 +22,8 @@ export function Referrals({ state, actions }) {
   return (
     <>
       <div className="prefs-refer-banner">
-        <h3>Earn 5% on every challenge purchase</h3>
-        <p>Share your referral link to earn a commission on challenge purchases.</p>
+        <h3>Referral preview · 5% rate</h3>
+        <p>Try creating a demo code. No real commissions are paid.</p>
       </div>
       <div className="prefs-stats">
         {[

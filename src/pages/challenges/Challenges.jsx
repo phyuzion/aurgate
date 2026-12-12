@@ -100,7 +100,7 @@ export function Challenges({ accounts = [], addToCart, startTrial }) {
         startTrial={startTrial}
       />
       <p className="cg-terms">
-        By participating, you agree to our{' '}
+        Explore the demo{' '}
         <a href={hrefFor("/site/terms")}>
           Terms
         </a>{' '}

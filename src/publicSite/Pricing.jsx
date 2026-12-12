@@ -1,3 +1,4 @@
+import { hrefFor } from '../paths'
 import { useState } from 'react'
 import { productsFor, sizes } from '../pages/challenges/catalogue'
 
@@ -45,15 +46,17 @@ function Value({ field, plan, off, change }) {
             <small>
               {text
                 .split(' / ')
-                .map((percent) => Math.round((plan.size * parseFloat(percent)) / 100).toLocaleString('en-US'))
+                .map((percent) =>
+                  Math.round((plan.size * parseFloat(percent)) / 100).toLocaleString('en-US'),
+                )
                 .join(' / ')}{' '}
               USDC
             </small>
           )}
           {field === 'daily' && plan.addOn > 0 && (
             <label>
-              <input type="checkbox" checked={off} onChange={(e) => change(e.target.checked)} /> No limit +
-              {money(plan.addOn)}
+              <input type="checkbox" checked={off} onChange={(e) => change(e.target.checked)} /> No limit
+              +{money(plan.addOn)}
             </label>
           )}
         </>
@@ -157,4 +160,3 @@ export function Pricing() {
     </div>
   )
 }
-import { hrefFor } from '../paths'

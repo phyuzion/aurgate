@@ -31,18 +31,29 @@ export function Overview({ account, stats }) {
     [share, setShare] = useState('')
   const money = (n) => <span className={n > 0 ? 'positive' : n < 0 ? 'negative' : ''}>{amount(n)}</span>
   const shareButton = (label) => (
-    <button type="button" className="an-share" aria-label={'Share ' + label} onClick={() => setShare(label)}>
+    <button
+      type="button"
+      className="an-share"
+      aria-label={'Share ' + label}
+      onClick={() => setShare(label)}
+    >
       <ExternalLink size={15} />
     </button>
   )
-  const since = Date.now() - (time==='24H'?1:parseInt(time))*86400000
+  const since = Date.now() - (time === '24H' ? 1 : parseInt(time)) * 86400000
   const history = [account.equity]
-  for (const {time,amount} of [...stats.events].reverse()) {
-    if (time>=since) history.push(history.at(-1)-amount)
+  for (const { time, amount } of [...stats.events].reverse()) {
+    if (time >= since) history.push(history.at(-1) - amount)
   }
   history.reverse()
-  let peak=history[0]
-  const series = chart==='Equity' ? history : history.map(v=>{peak=Math.max(peak,v);return v-peak})
+  let peak = history[0]
+  const series =
+    chart === 'Equity'
+      ? history
+      : history.map((v) => {
+          peak = Math.max(peak, v)
+          return v - peak
+        })
   const shareValue = share === '24H Net P&L' ? stats.last24 : stats.lifetime
   return (
     <>
@@ -58,18 +69,37 @@ export function Overview({ account, stats }) {
           ],
           ['Lifetime P&L', money(stats.lifetime), account.name, shareButton('Lifetime P&L')],
           ['Equity', usd(account.equity)],
-          ['Win Rate', <WinRate stats={stats} />, 'out of ' + stats.closed.length + ' trades'],
-          ['Profit Factor', ratio(stats.factor), !Number.isFinite(stats.factor) ? 'Needs more trades' : ''],
-          ['Sharpe Ratio', ratio(stats.sharpe), !Number.isFinite(stats.sharpe) ? 'Needs more trades' : ''],
+          [
+            'Win Rate',
+            <WinRate stats={stats} />,
+            'out of ' + stats.closed.length + (stats.closed.length === 1 ? ' trade' : ' trades'),
+          ],
+          [
+            'Profit Factor',
+            ratio(stats.factor),
+            !Number.isFinite(stats.factor) ? 'Needs more trades' : '',
+          ],
+          [
+            'Sharpe Ratio',
+            ratio(stats.sharpe),
+            !Number.isFinite(stats.sharpe) ? 'Needs more trades' : '',
+          ],
         ]}
       />
       <div className="an-overview">
         <section className="an-card an-equity">
           <header>
             <Segments label="Chart" items={['Equity', 'Drawdown']} value={chart} onChange={setChart} />
-            <Segments label="Chart timeframe" items={['24H', '7D', '30D']} value={time} onChange={setTime} />
+            <Segments
+              label="Chart timeframe"
+              items={['24H', '7D', '30D']}
+              value={time}
+              onChange={setTime}
+            />
           </header>
-          <div className="ag-history"><Curve key={chart+time} values={series} label={chart+' '+time} comparison={btc}/></div>
+          <div className="ag-history">
+            <Curve key={chart + time} values={series} label={chart + ' ' + time} comparison={btc} />
+          </div>
           <footer className="an-legend">
             <span>{chart}</span>
             <button aria-pressed={btc} onClick={() => setBtc(!btc)}>

@@ -52,7 +52,7 @@ export function MobileChallengeSheet({ onClose, addToCart, startTrial }) {
             {size ? 'Add to cart' : 'Start Demo'}
           </button>
           <p>
-            By participating, you agree to our{' '}
+            Explore the demo{' '}
             <a href={hrefFor("/site/terms")}>
               Terms
             </a>{' '}

@@ -101,7 +101,7 @@ export function Developer({ state, actions }) {
           </a>
         }
       >
-        <p>Base URL: https://api.aurgate.example/v1</p>
+        <p>Example base URL · https://api.aurgate.example/v1</p>
         <p>WebSocket: wss://api.aurgate.example/ws</p>
         {Object.entries(reference).map(([section, endpoints]) => (
           <div key={section} className="prefs-endpoints">

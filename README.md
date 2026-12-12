@@ -8,6 +8,6 @@ Use fictional information. State stays in the browser's local storage and Indexe
 
 ## Run locally
 
-Use Node.js 22.12 or newer. Run `npm ci` and `npm run dev`. For a root-hosted bundle run `npm run build`. For the GitHub project site run `npm run build:pages` and serve with `npm run preview -- --base=/aurgate/`.
+Use Node.js 22.12 or newer. Run `npm ci` and `npm run dev`. Run `npm test` to check order accounting. For a root-hosted bundle run `npm run build`. For the GitHub project site run `npm run build:pages` and serve with `npm run preview -- --base=/aurgate/`.
 
 Pushes to main publish the static build using GitHub Pages. If the repository is renamed, update the build base path in package.json. Stock routes receive static entry points, and client-generated account URLs use the SPA fallback.

@@ -15,7 +15,7 @@ import {
 } from 'lucide-react'
 import { collections, articleLink } from '../faq/collections'
 import { SupportArticle } from './SupportArticle'
-const help = collections.map(c => ({ title:c.name, articles:c.articles.map(a => ({
+const help = collections.map(c => ({ title:c.name, description:c.description, articles:c.articles.map(a => ({
   ...a,title:a.question,updated:a.updatedAt,url:hrefFor(articleLink(c,a)),
 })) }))
 const articles = help.flatMap(c=>c.articles)

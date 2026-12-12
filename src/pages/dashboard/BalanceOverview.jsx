@@ -49,7 +49,13 @@ export function BalanceOverview({ accounts, orders, selected, verified, selectAc
       </p>
       {accounts.length > 0 && (
         <div className="dash-equity-slot">
-          <Curve values={equityHistory(orders.filter(o=>ids.has(o.account)),equity)} label="Simulated equity history"/>
+          <Curve
+            values={equityHistory(
+              orders.filter((o) => ids.has(o.account)),
+              equity,
+            )}
+            label="Simulated equity history"
+          />
         </div>
       )}
       <div className="home-actions">
@@ -63,7 +69,7 @@ export function BalanceOverview({ accounts, orders, selected, verified, selectAc
           <span className="mobile-caption">Withdrawable:</span> <b>{usd(profit, profit ? 2 : 0)}</b>
         </span>
         <Link to={verified ? '/settings/payouts' : '/settings/security'}>
-          {verified ? 'Payouts' : 'Complete KYC'} <ChevronRight size={15} />
+          {verified ? 'Payouts' : 'Demo verification'} <ChevronRight size={15} />
         </Link>
       </div>
     </section>

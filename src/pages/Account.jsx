@@ -2,7 +2,7 @@ import { ArrowDownUp, ArrowRight, ShieldCheck, Target, Wallet } from 'lucide-rea
 import { useParams } from 'react-router-dom'
 import { Curve, equityHistory } from '../components/Charts'
 import { accountSize, usd } from '../data'
-import { Button, Change, ChartSlot, Empty, PageHeading, Panel, PanelHeading } from '../ui'
+import { Button, Change, Empty, PageHeading, Panel, PanelHeading } from '../ui'
 import { Metric } from '../components/Metric'
 
 export function Account({ accounts, orders, advance, verified }) {
