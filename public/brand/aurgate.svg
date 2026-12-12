@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Aurgate">
+  <defs>
+    <linearGradient id="gold" x1="5" y1="52" x2="59" y2="15" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9985E"/><stop offset=".38" stop-color="#F2D6A6"/>
+      <stop offset=".58" stop-color="#FFF0D3"/><stop offset="1" stop-color="#CAA26F"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#gold)">
+    <path d="M2 56 29 5h6l27 51H50L32 19 13 56Z"/>
+    <path d="M20 56 32 32l12 24h-7V45a5 5 0 0 0-10 0v11Z"/>
+  </g>
+</svg>

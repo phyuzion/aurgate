@@ -1,0 +1,67 @@
+import { competitions as practiceCompetitions } from '../../data'
+
+export const events = [
+  {
+    id: '1m-max-trading-tournament',
+    name: '$1,000,000 Max Trading Tournament',
+    start: 'Nov 30, 11:30 PM',
+    end: 'Dec 8, 8:59 AM',
+    entrants: 4432,
+    prize: '$1,000,000',
+    reward: 'in Max accounts',
+    theme: 'max',
+    leverage: 40,
+    allocation: 50000,
+    prizes: [
+      '1st — Two $50K Max accounts and a merch box',
+      '2nd — $50K and $25K Max accounts',
+      '3rd — $50K Max account',
+      '4th–20th — $25K Max account each',
+      '21st–55th — $10K Max account each',
+    ],
+  },
+  {
+    id: 'aster-aurgate-trading-tournament',
+    name: 'Aurgate Momentum Trading Tournament',
+    start: 'Aug 6, 9:00 PM',
+    end: 'Aug 13, 9:00 PM',
+    entrants: 2852,
+    capacity: 5000,
+    prize: '$10,000',
+    reward: 'in $ASTER',
+    theme: 'aster',
+    allocation: 25000,
+  },
+  {
+    id: 'lighter-aurgate-trading-tournament',
+    name: 'Aurgate Precision Trading Tournament',
+    start: 'Jul 23, 10:00 PM',
+    end: 'Jul 30, 9:00 PM',
+    entrants: 3908,
+    capacity: 10000,
+    prize: '$1,000,000',
+    reward: 'in challenge accounts',
+    theme: 'lighter',
+    allocation: 25000,
+  },
+  {
+    id: '1m-trad-comp-aurgate',
+    name: 'Aurgate’s $1M Trading Tournament',
+    start: 'Jun 24, 9:00 PM',
+    end: 'Jul 1, 9:00 PM',
+    entrants: 5044,
+    prize: '$1,000,000',
+    reward: 'in challenge accounts',
+    theme: 'summer',
+    allocation: 25000,
+  },
+].map((event) => ({ ...event, status: 'Ended' }))
+
+export const practiceEvents = practiceCompetitions.map((event) => ({
+  ...event,
+  allocation: 25000,
+  theme: 'practice',
+  start: event.dates,
+  end: '',
+  practice: true,
+}))

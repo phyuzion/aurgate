@@ -1,0 +1,500 @@
+.tt-mobile-quote,
+.tt-mobile-tabs {
+  display: none;
+}
+.tt-root .modal:has(.tt-market-dialog) {
+  width: min(790px, calc(100vw - 24px));
+}
+.tt-root .market-results {
+  max-height: 54dvh;
+  overflow: auto;
+}
+.tt-root .market-results table {
+  min-width: 0;
+  text-align: right;
+}
+.tt-root .market-results td,
+.tt-root .market-results th {
+  padding: 8px 5px;
+  text-align: right;
+}
+.tt-root .market-results td:nth-child(2),
+.tt-root .market-results th:nth-child(2) {
+  text-align: left;
+}
+.tt-root .market-results td:nth-child(2) button {
+  width: 100%;
+  text-align: left;
+}
+.tt-root .market-results tbody tr:hover {
+  background: #ffffff08;
+  cursor: pointer;
+}
+.tt-root .market-results td:first-child {
+  color: #dec572;
+}
+.tt-leverage {
+  display: grid;
+  gap: 13px;
+}
+.tt-leverage input[type='range'] {
+  width: 100%;
+  accent-color: #e9e9eb;
+}
+.tt-leverage label {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.tt-leverage input[type='number'] {
+  background: #28282c;
+  color: inherit;
+  border: 1px solid #3b3b3e;
+  padding: 8px;
+  width: 72px;
+  border-radius: 5px;
+}
+.tt-root .tt-leverage .tt-submit {
+  background: #f4f4f6;
+  color: #111;
+}
+.tt-market-info {
+  padding: 12px;
+  display: grid;
+  gap: 15px;
+  font-size: 12px;
+}
+.tt-market-info header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.tt-market-info header b {
+  font-size: 16px;
+}
+.tt-positioning,
+.tt-distribution > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.tt-positioning button {
+  font-size: 10px;
+}
+.tt-distribution small {
+  display: block;
+  margin-bottom: 5px;
+}
+.tt-distribution i {
+  display: block;
+  height: 5px;
+  margin-top: 6px;
+  border-radius: 4px;
+  background: linear-gradient(to right, #48a773 var(--long), #a34c61 var(--long));
+}
+@media (max-width: 680px) {
+  .tt-page {
+    min-height: calc(100dvh - 64px);
+    padding-bottom: 60px;
+  }
+  .tt-root,
+  .tt-mirror,
+  .tt-extended,
+  .tt-extended.tt-mirror {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 0 4px;
+    min-height: 0;
+    height: auto;
+  }
+  .tt-chart {
+    display: flex;
+    gap: 0;
+    overflow: visible;
+  }
+  .tt-strip {
+    border: none;
+    background: none;
+    border-radius: 0;
+    min-height: 54px;
+    gap: 7px;
+    overflow: visible;
+  }
+  .tt-root .tt-strip > :is(div, button) {
+    display: none;
+    border: none;
+  }
+  .tt-root .tt-strip > .tt-select-market {
+    display: flex;
+    order: 0;
+    margin-right: auto;
+    padding: 0;
+    gap: 6px;
+  }
+  .tt-select-market span {
+    font-size: 12px;
+    font-weight: 650;
+    color: #fff;
+  }
+  .tt-strip .tt-select-market span > b {
+    display: none;
+  }
+  .tt-root .tt-strip > .tt-volume,
+  .tt-root .tt-strip > .tt-oi,
+  .tt-root .tt-strip > .tt-cap {
+    display: grid;
+    text-align: right;
+    padding: 0;
+    font-size: 10px;
+  }
+  .tt-strip .tt-volume {
+    order: 1;
+  }
+  .tt-strip .tt-oi {
+    order: 2;
+  }
+  .tt-strip .tt-cap {
+    order: 3;
+  }
+  .tt-strip small {
+    font-size: 9px;
+    justify-content: flex-end;
+  }
+  .tt-mobile-quote {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 68px;
+    padding: 1px 2px 9px;
+  }
+  .tt-mobile-quote strong {
+    display: block;
+    font-size: 24px;
+    line-height: 1.12;
+    letter-spacing: -0.05em;
+  }
+  .tt-mobile-quote span {
+    display: block;
+    font-size: 11px;
+    margin-top: 4px;
+  }
+  .tt-root .tt-mobile-quote button {
+    padding: 8px 20px;
+    background: white;
+    color: #151515;
+    font-size: 12px;
+    font-weight: 650;
+    border-radius: 7px;
+  }
+  .tt-mobile-tabs {
+    display: flex;
+    border-bottom: 1px solid #303034;
+    gap: 2px;
+  }
+  .tt-mobile-tabs button {
+    flex: 1;
+    color: #9f9fa8;
+    border-radius: 0;
+    font-size: 11px;
+    white-space: nowrap;
+    padding: 8px 1px;
+  }
+  .tt-mobile-tabs button[aria-selected='true'] {
+    color: white;
+    border-bottom: 2px solid white;
+  }
+  .tt-chart-shell {
+    height: 350px;
+    flex: none;
+    border-radius: 0 0 6px 6px;
+  }
+  .tt-root[data-view='Chart'] > .tt-book {
+    display: none;
+  }
+  .tt-root:not([data-view='Chart']) .tt-chart-shell {
+    display: none;
+  }
+  .tt-root > .tt-book {
+    height: 350px;
+    flex: none;
+    border-radius: 0 0 6px 6px;
+  }
+  .tt-root .tt-book .tt-tabbar {
+    display: none;
+  }
+  .tt-activity {
+    min-height: 205px;
+    overflow: visible;
+  }
+  .tt-all-accounts {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 8px;
+    font-size: 10px;
+    color: #b4b4bc;
+  }
+  .tt-all-accounts input {
+    appearance: none;
+    height: 14px;
+    width: 24px;
+    margin: 0;
+    border-radius: 12px;
+    background: radial-gradient(circle at 7px center, #ddd 0 4px, transparent 5px) #3b3b40;
+  }
+  .tt-all-accounts input:checked {
+    background: radial-gradient(circle at 17px center, #fff 0 4px, transparent 5px) #448566;
+  }
+  .tt-history-table[data-activity='Positions'] td.table-empty {
+    display: table-cell;
+  }
+  .tt-root .tt-footer {
+    min-height: 20px;
+  }
+  .tt-ticket-sheet {
+    position: fixed;
+    inset: auto 0 0;
+    margin: 0;
+    height: 74dvh;
+    max-height: 74dvh;
+    width: 100%;
+    max-width: none;
+    overflow: auto;
+    border: 1px solid #38383c;
+    border-bottom: 0;
+    border-radius: 15px 15px 0 0;
+    background: #1d1d20;
+    color: #f2f2f3;
+    padding: 0;
+  }
+  .tt-ticket-sheet::backdrop {
+    background: #0009;
+  }
+  .tt-sheet-surface {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .tt-sheet-surface > header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+  }
+  .tt-sheet-surface > header button {
+    display: grid;
+    place-content: center;
+    width: 90px;
+    height: 20px;
+  }
+  .tt-sheet-surface > header button i {
+    height: 4px;
+    width: 58px;
+    background: #5a5a60;
+    border-radius: 4px;
+  }
+  .tt-ticket-sheet .tt-order {
+    position: relative;
+    display: flex;
+    flex: 1;
+    overflow: visible;
+    border: 0;
+    padding: 0 0 60px;
+  }
+  .tt-ticket-sheet .tt-order > form {
+    display: grid;
+    padding: 8px 16px;
+    gap: 10px;
+  }
+  .tt-ticket-sheet .tt-size-box {
+    min-height: 95px;
+  }
+  .tt-ticket-sheet .tt-account-foot {
+    margin-top: 10px;
+    padding: 10px 16px;
+    border: 0;
+  }
+  .tt-ticket-sheet form > .tt-submit {
+    position: absolute;
+    bottom: 12px;
+    left: 16px;
+    right: 16px;
+    width: calc(100% - 32px);
+    height: 42px;
+  }
+  .tt-ticket-sheet .tt-estimates {
+    margin: 6px 0 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .tt-root {
+    padding-inline: 4px;
+    gap: 4px;
+  }
+  .tt-root .tt-strip,
+  .tt-mobile-quote {
+    background: var(--tt-surface);
+    padding-inline: 12px;
+  }
+  .tt-root .tt-strip {
+    border-radius: 8px 8px 0 0;
+    margin-top: 3px;
+  }
+  .tt-mobile-quote {
+    border-radius: 0 0 8px 8px;
+    margin-bottom: 4px;
+    gap: 8px;
+  }
+  .tt-mobile-quote > div {
+    min-width: 0;
+  }
+  .tt-root .tt-mobile-quote button {
+    width: 44%;
+    min-height: 44px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+  .tt-root .tt-mobile-tabs {
+    background: var(--tt-surface);
+    border-radius: 7px 7px 0 0;
+  }
+  .tt-root .tt-mobile-tabs button {
+    font-size: 13px;
+    min-height: 35px;
+  }
+  .tt-root .tt-mobile-tabs button[aria-selected='true'] {
+    border-bottom-color: #17ae85;
+  }
+  .tt-root .tt-activity .tt-tabbar {
+    height: 36px;
+  }
+  .tt-root .tt-activity .tt-tabs button {
+    font-size: 12px;
+  }
+  .tt-root .tt-activity .tt-tool,
+  .tt-root .tt-activity .tt-close-tab {
+    display: none;
+  }
+  .tt-root .tt-all-accounts {
+    padding-inline: 5px;
+    font-size: 12px;
+  }
+  .tt-root .tt-activity th,
+  .tt-root .tt-activity td {
+    font-size: 12px;
+  }
+  .tt-root .tt-activity td.table-empty {
+    font-size: 14px;
+  }
+  .tt-root .tt-footer {
+    display: none;
+  }
+  .tt-ticket-sheet .tt-sheet-surface,
+  .tt-ticket-sheet .tt-order {
+    background: #19191c;
+  }
+  .tt-ticket-sheet .tt-order > form {
+    padding: 6px 16px 12px;
+    gap: 9px;
+    font-size: 14px;
+  }
+  .tt-ticket-sheet .tt-order-tools {
+    gap: 8px;
+  }
+  .tt-ticket-sheet .tt-order-tools > * {
+    min-height: 36px;
+    border-radius: 19px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .tt-ticket-sheet .tt-order-tools > a {
+    width: 36px;
+  }
+  .tt-ticket-sheet .tt-sides {
+    height: 44px;
+    border-radius: 23px;
+    margin: 7px 0 0;
+  }
+  .tt-ticket-sheet .tt-sides button {
+    border-radius: 23px;
+    font-size: 14px;
+  }
+  .tt-ticket-sheet .tt-size-box {
+    min-height: 106px;
+  }
+  .tt-ticket-sheet .tt-size-box input {
+    font-size: 32px;
+  }
+  .tt-ticket-sheet .tt-size-box button {
+    font-size: 24px;
+  }
+  .tt-ticket-sheet .tt-size-box small {
+    font-size: 14px;
+  }
+  .tt-ticket-sheet .tt-size-slider {
+    margin: 4px 0 9px;
+    gap: 10px;
+  }
+  .tt-ticket-sheet .tt-size-slider label,
+  .tt-ticket-sheet .tt-size-slider button {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+  .tt-ticket-sheet .tt-lines {
+    font-size: 14px;
+    gap: 7px;
+  }
+  .tt-ticket-sheet .tt-order .tt-toggle {
+    padding: 13px;
+    font-weight: 550;
+    font-size: 14px;
+    min-height: 45px;
+  }
+  .tt-ticket-sheet .tt-estimates {
+    margin-top: 11px;
+  }
+  .tt-ticket-sheet .tt-estimates dt,
+  .tt-order .tt-estimates dt {
+    text-underline-offset: 2px;
+    text-decoration: underline dotted #666;
+  }
+  .tt-ticket-sheet .tt-account-foot {
+    display: none;
+  }
+  .tt-root .tt-chart-periods {
+    visibility: hidden;
+    position: absolute;
+  }
+}
+
+.tt-tab-select { display: none; }
+.tt-activity { container: activity / inline-size; }
+.tt-book { container: orderbook / inline-size; }
+.tt-root .tt-order > form { min-width: 0; grid-auto-columns: minmax(0, 1fr); }
+.tt-strip :is(button, div) { max-width: 100%; }
+.tt-root .record-sort { align-items: center; justify-content: space-between; padding: 8px 0; }
+.tt-root .records-compact .record-sort { display: flex; flex-wrap: wrap; }
+.tt-root .market-results.records-compact td { text-align: left; }
+@container activity (max-width: 870px) {
+  .tt-activity .tt-tabs { display: none; }
+  .tt-activity .tt-tab-select { display: block; min-width: 0; margin-right: auto; }
+}
+@container orderbook (max-width: 365px) {
+  .tt-book .tt-tabs { display: none; }
+  .tt-book .tt-tab-select { display: block; min-width: 0; margin-right: auto; }
+}
+@media (max-width: 680px) {
+  .tt-root .tt-strip { flex-wrap: wrap; gap: 4px 6px; }
+  .tt-root .tt-mobile-tabs { flex-wrap: wrap; }
+  .tt-root .tt-mobile-tabs button { font-size: clamp(11px, 3.2vw, 13px); }
+  .tt-market-details { background: var(--tt-surface); padding: 3px 12px 7px; }
+  .tt-market-details summary { cursor: pointer; color: var(--tt-muted); }
+  .tt-market-details dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; margin: 6px 0; }
+  .tt-market-details dd { margin: 0; text-align: right; }
+}
+@media (min-width: 681px) {
+  .tt-market-details { display: none; }
+}

@@ -1,0 +1,119 @@
+main:has(> .tt-root) {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+.tt-root {
+  --tt-surface: #1d1d20;
+  --tt-edge: #303034;
+  --tt-muted: #a2a2a9;
+  --tt-green: #57c987;
+  --tt-red: #ed718b;
+  box-sizing: border-box;
+  position: relative;
+  display: grid;
+  align-items: stretch;
+  color: #f2f2f3;
+  background: #0d0d0e;
+  font:
+    12px/1.4 Inter,
+    system-ui,
+    sans-serif;
+  min-width: 0;
+  height: max(726px, calc(100dvh - 64px));
+  padding: 0 8px;
+  grid-template-columns: minmax(0, 3.05fr) minmax(188px, 1fr) minmax(202px, 1fr);
+  grid-template-rows: minmax(360px, 2fr) minmax(148px, 1fr) 20px;
+  grid-template-areas: 'chart book order' 'activity activity order' 'foot foot foot';
+  gap: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.tt-mirror {
+  grid-template-columns: minmax(188px, 1fr) minmax(0, 3.05fr) minmax(202px, 1fr);
+  grid-template-areas: 'book chart order' 'activity activity order' 'foot foot foot';
+}
+.tt-extended {
+  grid-template-areas: 'chart book order' 'activity book order' 'foot foot foot';
+}
+.tt-extended.tt-mirror {
+  grid-template-areas: 'book chart order' 'book activity order' 'foot foot foot';
+}
+.tt-root button,
+.tt-root select {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+}
+.tt-root select,
+.tt-root option,
+.tt-root input {
+  color-scheme: dark;
+}
+.tt-root button:hover,
+.tt-root select:hover {
+  background-color: #ffffff0d;
+}
+.tt-root button:disabled,
+.tt-root input:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+.tt-card,
+.tt-chart-shell,
+.tt-strip {
+  background: var(--tt-surface);
+  min-width: 0;
+  min-height: 0;
+  border-radius: 8px;
+}
+.tt-chart {
+  grid-area: chart;
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  gap: 8px;
+}
+.tt-strip {
+  display: flex;
+  min-height: 64px;
+  flex-shrink: 0;
+  align-items: center;
+  flex-wrap: wrap;
+  row-gap: 6px;
+  padding-block: 5px;
+  scrollbar-width: none;
+  white-space: nowrap;
+  border: 1px solid var(--tt-edge);
+}
+.tt-strip::-webkit-scrollbar,
+.tt-tabs::-webkit-scrollbar {
+  display: none;
+}
+.tt-strip > div,
+.tt-strip > button {
+  padding: 0 15px;
+  border-right: 1px solid var(--tt-edge);
+  text-align: left;
+}
+.tt-strip b {
+  display: block;
+  font-weight: 500;
+}
+.tt-strip small,
+.tt-strip > button > span {
+  font-size: 11px;
+  color: var(--tt-muted);
+}
+.tt-strip small {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.tt-strip > button > span > b {
+  color: white;
+}

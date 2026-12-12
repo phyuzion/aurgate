@@ -1,0 +1,104 @@
+.tt-book {
+  grid-area: book;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--tt-edge);
+}
+.tt-activity {
+  grid-area: activity;
+  overflow: auto;
+}
+.tt-order {
+  grid-area: order;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  border: 1px solid var(--tt-edge);
+}
+.tt-root .tt-tabbar {
+  display: flex;
+  position: relative;
+  align-items: center;
+  min-height: 29px;
+  height: auto;
+  flex-shrink: 0;
+  min-width: 0;
+  padding: 0 4px;
+  border-bottom: 1px solid #313136;
+  background: #151517;
+  border-radius: 7px 7px 0 0;
+}
+.tt-tabs {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  min-width: 0;
+  scrollbar-width: none;
+  height: 100%;
+  flex: 1;
+}
+.tt-tabs > span {
+  display: flex;
+  align-items: center;
+  flex: none;
+  padding: 0 2px;
+}
+.tt-tabs > span:has([aria-selected='true']) {
+  background: var(--tt-surface);
+  border-inline: 1px solid var(--tt-edge);
+}
+.tt-tabs button {
+  white-space: nowrap;
+  color: var(--tt-muted);
+  font-size: 11px;
+  padding: 3px 6px;
+}
+.tt-tabs [aria-selected='true'] {
+  color: white;
+}
+.tt-tabs .tt-close-tab {
+  padding: 2px 0;
+  line-height: 1;
+  opacity: 0.6;
+}
+.tt-root .tt-tool {
+  flex: none;
+  display: grid;
+  place-content: center;
+  width: 21px;
+  height: 22px;
+  padding: 0;
+  color: var(--tt-muted);
+}
+.tt-root .tt-tool[aria-pressed='true'] {
+  color: white;
+  background: #47474d;
+}
+.tt-popover,
+.tt-system-info {
+  position: absolute;
+  z-index: 5;
+  top: 26px;
+  right: 3px;
+  padding: 12px;
+  border: 1px solid #414147;
+  color: #eee;
+  background: #27272b;
+  border-radius: 7px;
+  box-shadow: 0 8px 32px #0009;
+}
+.tt-popover {
+  min-width: 140px;
+  display: grid;
+  gap: 5px;
+}
+.tt-popover label {
+  display: flex;
+  gap: 6px;
+}
+.tt-popover > button,
+.tt-modal-form > button {
+  background: #ededee;
+  color: #111;
+  padding: 6px 12px;
+}

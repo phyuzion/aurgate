@@ -1,0 +1,177 @@
+{
+  "path": "/faq/payouts",
+  "name": "Payouts & Withdrawals",
+  "description": "How and when you get paid.",
+  "groups": [
+    {
+      "name": "",
+      "articles": [
+        {
+          "id": "payouts-0",
+          "slug": "what-is-the-minimum-payout-amount",
+          "displayOrder": 0,
+          "question": "What is the minimum payout amount?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The example threshold is $20 of eligible simulated rewards."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "payouts-1",
+          "slug": "how-do-i-request-a-payout",
+          "displayOrder": 1,
+          "question": "How do I request a payout?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Open Settings → Payouts with the Max Funded sample. Close outstanding orders first and complete simulated verification if prompted."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "payouts-2",
+          "slug": "when-is-my-account-eligible-for-a-payout",
+          "displayOrder": 2,
+          "question": "When is my account eligible for a payout?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The account must be funded, have no pending trades or open positions, and meet the simulated reward threshold."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "payouts-3",
+          "slug": "what-payout-methods-are-available",
+          "displayOrder": 3,
+          "question": "What payout methods are available?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Payouts are recorded in the browser only. No bank transfer or token transaction takes place."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "payouts-4",
+          "slug": "what-is-the-profit-split",
+          "displayOrder": 4,
+          "question": "What is the profit split?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The sample funded account uses an 80% share of eligible gains. Evaluation gains are excluded."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "payouts-5",
+          "slug": "does-a-payout-affect-my-drawdown-limit",
+          "displayOrder": 5,
+          "question": "Does requesting a payout affect my drawdown limit?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The demo returns the funded balance to its starting allocation after a full simulated payout."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "payouts-6",
+          "slug": "do-i-need-kyc-to-get-paid",
+          "displayOrder": 6,
+          "question": "Do I need to complete KYC to receive payouts?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Use the demo verification control in Settings. You will never need to upload a document."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "payouts-7",
+          "slug": "can-i-make-partial-withdrawals",
+          "displayOrder": 7,
+          "question": "Can I make partial withdrawals?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The simulator records the full eligible amount in one request."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "payouts-8",
+          "slug": "are-there-payout-fees",
+          "displayOrder": 8,
+          "question": "Are there any payout fees?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The local demo does not charge withdrawal fees."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "payouts-9",
+          "slug": "do-i-need-to-pay-taxes-on-payouts",
+          "displayOrder": 9,
+          "question": "Do I need to pay taxes on my payouts?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "This demo sends no money and generates no tax documents."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "payouts-10",
+          "slug": "what-happens-if-my-payout-has-not-arrived",
+          "displayOrder": 10,
+          "question": "What if my payout has not arrived?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Check the history in Settings → Payouts in the same browser. A simulated record does not initiate a transfer."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+.tt-market-dialog {
+  display: grid;
+  gap: 6px;
+}
+.tt-market-dialog .tt-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid #444;
+  border-radius: 5px;
+}
+.tt-search input {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  width: 100%;
+}
+.tt-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.tt-pills button {
+  padding: 5px;
+}
+.tt-pills button[aria-pressed='true'] {
+  background: #3c3c40;
+}
+.tt-market-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.6fr;
+  gap: 4px;
+  text-align: right;
+  padding: 9px 3px;
+}
+.tt-market-row b {
+  text-align: left;
+}

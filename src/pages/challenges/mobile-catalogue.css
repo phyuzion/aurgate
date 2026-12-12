@@ -1,0 +1,133 @@
+.mc-content {
+  padding: 0 15px 18px;
+}
+.mc-intro {
+  text-align: center;
+  font-size: 14px;
+  color: #a4a4ac;
+  margin: 16px 0;
+}
+.mobile-catalogue .cg-options {
+  width: 100%;
+  flex-wrap: wrap;
+  border-radius: 12px;
+  padding: 6px;
+  background: #262629;
+  gap: 1px;
+  scrollbar-width: none;
+
+}
+.mobile-catalogue .cg-options::-webkit-scrollbar {
+  display: none;
+}
+.mobile-catalogue .cg-options button {
+  flex: 1 0 49px;
+  font-size: 14px;
+  font-weight: 540;
+  min-height: 32px;
+  padding: 6px 9px;
+
+}
+.mobile-catalogue .cg-options + .cg-options {
+  margin-top: 16px;
+}
+.mc-products {
+  margin: 24px 0 9px;
+  display: grid;
+  gap: 8px;
+}
+.mc-product {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding: 12px 15px;
+  min-height: 62px;
+  border: 2px solid transparent;
+  border-radius: 11px;
+  background: #272729;
+  cursor: pointer;
+}
+.mc-product.mc-selected {
+  border-color: white;
+  background: #343437;
+  box-shadow: inset 0 0 0 4px #252528;
+}
+.mc-product input {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #535359;
+  background: transparent;
+  margin: 0;
+  flex: none;
+}
+.mc-product input:checked {
+  border: 5px solid #00cb8c;
+}
+.mc-product small {
+  font-size: 13px;
+  color: #a3a3aa;
+  margin-left: 4px;
+}
+.mc-product .cg-badge {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.mc-rules {
+  margin: 0 8px;
+}
+.mc-rules > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  border-bottom: 1px solid #313134;
+  padding: 10px 7px;
+}
+.mc-rules dt {
+  color: #9999a1;
+  font-size: 14px;
+}
+.mc-rules dd {
+  margin: 0;
+  text-align: right;
+  font-size: 15px;
+  font-weight: 550;
+}
+.mc-rules dd small {
+  display: block;
+  font-weight: 400;
+  font-size: 11px;
+  color: #a8a8ad;
+  margin-top: 2px;
+}
+.mc-rules dd em {
+  font-size: 11px;
+  color: #9b9ba0;
+  font-style: normal;
+}
+.mc-submit {
+  display: block;
+  width: 100%;
+  background: #fafafa;
+  color: black;
+  border: 0;
+  border-radius: 12px;
+  height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.mobile-catalogue .bs-footer p,
+.mc-note {
+  text-align: center;
+  font-size: 11px;
+  color: #a3a3aa;
+  margin: 12px 0 0;
+}
+.bs-footer p a {
+  color: #e8e8ec;
+  text-decoration: underline;
+  font-weight: 550;
+}

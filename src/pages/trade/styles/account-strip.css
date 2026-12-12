@@ -1,0 +1,173 @@
+main:has(> .tt-page) {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+.tt-page {
+  background: #0d0d0e;
+}
+.tt-account-strip {
+  margin: 0 8px 8px;
+  display: flex;
+  align-items: center;
+  height: auto;
+  min-height: 28px;
+  gap: 0;
+  flex-wrap: wrap;
+  scrollbar-width: thin;
+  white-space: nowrap;
+  padding: 0 4px;
+  background: #1d1d20;
+  color: #f2f2f3;
+  border: 1px solid #303034;
+  border-radius: 7px;
+  font-size: 11px;
+}
+.tt-account-strip > div,
+.tt-account-strip > label {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 7px;
+  min-height: 26px;
+  position: relative;
+  padding: 0 14px;
+  border-right: 1px solid #36363a;
+}
+.tt-account-strip strong {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+}
+.tt-account-strip span,
+.tt-account-strip small {
+  color: #aaaab1;
+  font-size: 11px;
+}
+.tt-account-strip select {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  opacity: 0;
+  width: 100%;
+}
+.tt-account-strip a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-inline: auto 8px;
+  padding: 5px 8px;
+  color: #eee;
+}
+.tt-account-strip + .tt-root {
+  height: max(675px, calc(100dvh - 100px));
+}
+.tt-compact .tt-account-strip {
+  min-height: 24px;
+  height: auto;
+}
+.tt-compact .tt-order > form {
+  padding: 6px;
+  gap: 4px;
+}
+.tt-compact .tt-size-box {
+  min-height: 64px;
+}
+.tt-list-confirm button,
+.tt-history-table .modal-inner .tt-inline button {
+  padding: 6px 12px;
+  background: #38383d;
+}
+@media (max-width: 860px) {
+  .tt-account-strip + .tt-root {
+    height: auto;
+  }
+  .tt-account-strip {
+    margin: 0 5px 5px;
+  }
+}
+
+.tt-account-strip > label {
+  flex: none;
+  gap: 4px;
+  padding-inline: 8px;
+}
+.tt-account-strip > div {
+  justify-content: center;
+  padding-inline: 9px;
+}
+.tt-account-strip a {
+  margin: 0 3px 0 5px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #303033;
+  white-space: nowrap;
+}
+.tt-account-strip progress {
+  width: 32px;
+  height: 4px;
+  accent-color: #4abb88;
+}
+.tt-value-pair {
+  white-space: nowrap;
+}
+.tt-value-pair b {
+  font-weight: 500;
+}
+.tt-value-pair small {
+  font-size: inherit;
+  color: #96969c;
+}
+.tt-account-strip .tt-value-pair b {
+  color: #f2f2f3;
+  font-size: 12px;
+}
+.tt-account-strip .tt-value-pair .tt-up {
+  color: #60cb89;
+}
+.tt-account-foot .tt-risk-track {
+  padding: 0 0 12px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #303034;
+}
+.tt-account-foot .tt-account-value {
+  border: 0;
+  margin: 0;
+  padding: 0 0 9px;
+}
+.tt-risk-track > i {
+  display: block;
+  position: relative;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #e8657c, #9b656c, #56c886);
+}
+.tt-risk-track > i:after {
+  content: '';
+  position: absolute;
+  left: var(--mark);
+  top: -5px;
+  border: 3px solid transparent;
+  border-top: 5px solid #e3e3e7;
+  transform: translateX(-50%);
+}
+.tt-risk-track > div {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+.tt-risk-track span {
+  color: #aaaab1;
+  font-size: 11px;
+}
+.tt-risk-track span:last-child {
+  text-align: right;
+}
+.tt-risk-track strong {
+  display: block;
+  color: white;
+  font-size: 12px;
+  font-weight: 500;
+}

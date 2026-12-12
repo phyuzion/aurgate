@@ -1,0 +1,167 @@
+/* Warm neutral surfaces. Only navigation, floating controls and feature cards use blur. */
+:root[data-design=glass] {
+  --base: #100f0e;
+  --card: #1d1b19;
+  --edge: #37332f;
+  --ink: #fff8ed;
+  --muted: #bcb3a8;
+  --accent: #edcd9b;
+  --curve: 12px;
+  --display: 'Instrument Serif', Georgia, serif;
+  --weight: 400;
+  --gold: linear-gradient(114deg, #dbb480, #f6ddba 42%, #e4bc88 86%, #f1d4a8);
+  --pane: linear-gradient(117deg, #fff1d415, #fff1d403 45%, #d1ae7912), #241f1975;
+  --rim: inset 0 1px #fff4dd26, inset 0 0 0 1px #f7d6a317, 0 12px 32px #08060430;
+}
+html[data-design=glass] :is(.propp-app:not(:has(.tt-root)), .pfaq-hub) {
+  background:
+    radial-gradient(ellipse 47% 390px at 75% 0, #b7894e27, transparent),
+    radial-gradient(ellipse 27% 460px at 7% 250px, #9c603124, transparent),
+    var(--base) !important;
+  isolation: isolate;
+  position:relative;
+}
+html[data-design=glass] :is(.propp-app:not(:has(.tt-root)), .pfaq-hub)::before {
+  content:"";
+  position:absolute;
+  inset: 80px 0 auto;
+  height: clamp(300px, 35vw, 490px);
+  pointer-events:none;
+  z-index:-1;
+  background:var(--engraving) center / 100% 100% no-repeat;
+  mask-image:linear-gradient(90deg,#000, transparent 37%, transparent 65%,#000);
+  opacity:.32;
+}
+html[data-design=glass] :is(.site-header, .ps-header, .mobile-tabs) {
+  background:#13110edb !important;
+  backdrop-filter:blur(22px) saturate(1.15);
+  box-shadow:inset 0 -1px #fbd89b24;
+}
+html[data-design=glass] :is(.announcement, .ps-promo) {
+  background:#e0ae6310;
+  border-color:#f9dfb318;
+}
+html[data-design=glass] :is(.wordmark,.ph-brand) {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:#f6e5ca;
+}
+html[data-design=glass] :is(.wordmark picture,.ph-brand img) {display:none}
+html[data-design=glass] :is(.wordmark,.ph-brand)::before {
+  content:'';
+  background:url('/brand/aurgate.svg') center / contain no-repeat;
+  width:30px;
+  height:30px;
+}
+html[data-design=glass] :is(.wordmark,.ph-brand)::after {
+  content:'AURGATE';
+  font:600 16px/1 'Instrument Sans Variable', sans-serif;
+  letter-spacing:.135em;
+}
+@media (max-width:1100px) {
+  html[data-design=glass] .wordmark::after {display:none}
+}
+html[data-design=glass] .dash-mark,
+html[data-design=glass] .cg-badge::before {
+  background:url('/brand/aurgate.svg') center / contain no-repeat;
+  mix-blend-mode:normal;
+}
+html[data-design=glass] :is(.cg-intro h1, .pfaq-hub > header > h1) {
+  font-size:clamp(40px,5vw,64px);
+  letter-spacing:-.014em;
+  background:linear-gradient(160deg,#fffaf1 38%,#e8cba1 76%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+html[data-design=glass] .cg-highlights strong {font-weight:550}
+html[data-design=glass] .cg-highlights > * {border-color:#f0d19e30}
+html[data-design=glass] .cg-highlights i {background:#383028;color:#f4d8af;outline-color:var(--base)}
+html[data-design=glass] :is(.cg-options, .nav-account, .dash-card, .pfaq-card, .pfaq-search input, .mc-product, .dash-selector) {
+  background:var(--pane);
+  box-shadow:var(--rim);
+  border-color:#ffe0af12;
+  backdrop-filter:blur(16px);
+}
+html[data-design=glass] .dash-card-body {background:none}
+html[data-design=glass] .pfaq-search > svg {z-index:1;pointer-events:none;color:var(--muted)}
+html[data-design=glass] .pfaq-search input::placeholder {color:var(--muted)}
+html[data-design=glass] .pfaq-card:hover {background:var(--tint);border-color:var(--keyline)}
+html[data-design=glass] :is(.nav-popover,.pfaq-results,.modal) {
+  background:linear-gradient(145deg,#302b24ed,#191714f5);
+  box-shadow:var(--rim), 0 18px 54px #0007;
+  backdrop-filter:blur(22px);
+}
+html[data-design=glass] :is(.cg-feature,.mc-product.mc-selected) {
+  background:radial-gradient(ellipse 64% 150% at 58% 110%,#cc904633,transparent),
+    linear-gradient(112deg,#fbdfb422,#b7814609 55%,#ffdfa81a),#251f178a;
+  backdrop-filter:blur(18px);
+  box-shadow:var(--rim);
+  border-color:#e7c8993d;
+  border-top-color:#f9dfb675;
+  border-radius:16px;
+}
+html[data-design=glass] .cg-feature::before {
+  background:var(--engraving) center / 100% 175% no-repeat;
+  opacity:.43;
+}
+html[data-design=glass] :is(.cg-options button[aria-selected=true],.cg-feature button,.cg-max .cg-cta,.mc-submit,
+   .home-actions a:first-child,.ph-signup,.button-primary) {
+  background:var(--gold);
+  box-shadow:inset 0 1px #fff9e8b3,0 2px 6px #0a06042e;
+  color:#261b10;
+  border-radius:9px;
+}
+html[data-design=glass] .cg-capital meter::-webkit-meter-optimum-value {background:var(--gold)}
+html[data-design=glass] .cg-capital meter {height:5px;overflow:hidden}
+html[data-design=glass] :is(.cg-capital b,.cg-badge, .mc-product small) {color:var(--ink)}
+html[data-design=glass] .cg-table :is(th,td).cg-max {
+  background:#29231c;
+  box-shadow:inset 1px 0 #d6b48326,inset -1px 0 #d6b48326;
+}
+html[data-design=glass] .cg-table thead th.cg-max {background:linear-gradient(#403428,#29231c)}
+html[data-design=glass] :is(.tt-account-strip,.tt-tabs,.tt-order-tools > *, .tt-chart-periods button[aria-pressed=true]) {
+  background:var(--card);
+  border-color:var(--edge);
+}
+html[data-design=glass] :is(.tt-chart-periods button[aria-pressed=true], .tt-tabs [aria-selected=true]) {color:var(--accent)}
+html[data-design=glass] :is(.tt-chart-shell,.tt-card,.tt-strip) {box-shadow:inset 0 0 0 1px #fff0d60d}
+html[data-design=glass] :focus-visible {outline-color:var(--accent)}
+@keyframes ag-arrive {
+  from {opacity:0; transform:translateY(7px)}
+  to {opacity:1; transform:translateY(0)}
+}
+@keyframes ag-reflect {
+  from {transform:translateX(-130%) skew(-24deg)}
+  to {transform:translateX(440%) skew(-24deg)}
+}
+@media (prefers-reduced-motion:no-preference) {
+  html[data-design=glass] :is(.cg-intro, .pfaq-hub > header, .balance-area, .cg-highlights, .cg-feature, .pfaq-cards, .home-accounts) {
+    animation:ag-arrive .48s cubic-bezier(.2,.75,.2,1) backwards;
+  }
+  html[data-design=glass] :is(.cg-highlights,.pfaq-cards,.home-accounts) {animation-delay:70ms}
+  html[data-design=glass] .cg-feature {animation-delay:140ms}
+  html[data-design=glass] .cg-feature::after {
+    content:'';
+    position:absolute;
+    inset:0 auto 0 0;
+    width:30%;
+    background:linear-gradient(90deg,transparent,#ffe3b618,transparent);
+    pointer-events:none;
+    animation:ag-reflect 1.65s .44s ease-in-out both;
+  }
+  html[data-design=glass] :is(.cg-feature button,.mc-submit,.home-actions a,.ph-signup,.pfaq-card,.dash-card,.cg-options button) {
+    transition:transform .2s ease, box-shadow .2s ease, filter .2s ease, color .2s ease;
+  }
+  html[data-design=glass] .nav-popover {animation:ag-arrive .16s ease-out}
+  @media(hover:hover) {
+    html[data-design=glass] :is(.cg-feature button,.home-actions a,.pfaq-card,.dash-card:not(.dash-open),.ph-signup):hover {
+      transform:translateY(-2px);
+      box-shadow:var(--rim),0 6px 25px #ecb56215;
+    }
+  }
+}
+@media(max-width:650px) {
+  html[data-design=glass] :is(.propp-app:not(:has(.tt-root)),.pfaq-hub)::before {opacity:.14}
+}

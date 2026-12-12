@@ -1,0 +1,28 @@
+.tt-footer {
+  position: relative;
+  grid-area: foot;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 9px;
+  color: var(--tt-muted);
+}
+.tt-footer span,
+.tt-footer button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.tt-footer i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #35bb7f;
+}
+.tt-system-info {
+  bottom: 20px;
+  top: auto;
+  left: 55px;
+  right: auto;
+}

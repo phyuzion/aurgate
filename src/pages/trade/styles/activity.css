@@ -1,0 +1,97 @@
+.tt-history-table {
+  position: relative;
+  padding-top: 22px;
+}
+.tt-root table {
+  font-size: 11px;
+  font-weight: 400;
+}
+.tt-root td,
+.tt-root th {
+  white-space: nowrap;
+  padding: 9px 12px;
+  border-color: #323235;
+  color: inherit;
+}
+.tt-root th {
+  background: transparent;
+  color: var(--tt-muted);
+  border: 0;
+  border-bottom: 1px solid var(--tt-edge);
+  font-weight: 400;
+  font-size: 11px;
+}
+.tt-root .table-empty {
+  color: var(--tt-muted);
+  padding: 32px 10px;
+  text-align: center;
+}
+.tt-root .tt-columns {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  background: #242428;
+  padding: 4px;
+}
+.tt-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.tt-history-table td button {
+  background: #343439;
+  padding: 4px 7px;
+}
+.tt-column-checks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.tt-subtools {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+}
+.tt-subtools select {
+  background: #2b2b30;
+  padding: 4px;
+}
+.tt-news details {
+  padding: 10px;
+  border-bottom: 1px solid var(--tt-edge);
+}
+.tt-news summary {
+  cursor: pointer;
+}
+.tt-news summary small {
+  float: right;
+}
+.tt-news p {
+  margin-top: 6px;
+  color: var(--tt-muted);
+}
+
+.tt-all-accounts {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: 6px;
+  padding: 2px 6px;
+  color: #b4b4bc;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.tt-all-accounts input {
+  appearance: none;
+  cursor: pointer;
+  width: 32px;
+  height: 18px;
+  margin: 0;
+  border-radius: 12px;
+  background: radial-gradient(circle at 9px center, #eee 0 7px, transparent 8px) #37373b;
+}
+.tt-all-accounts input:checked {
+  background: radial-gradient(circle at 23px center, #fff 0 7px, transparent 8px) #448566;
+}

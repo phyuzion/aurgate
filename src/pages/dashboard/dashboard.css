@@ -1,0 +1,370 @@
+.dash-picker,
+.dash-filter-wrap,
+.dash-card {
+  position: relative;
+}
+.dash-picker {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 13px;
+  width: max-content;
+  max-width: 100%;
+  z-index: 3;
+}
+.dash-selector,
+.dash-filter,
+.dash-card-menu-trigger {
+  border: 0;
+  background: none;
+  color: #c2c2c6;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+.dash-selector {
+  max-width: 100%;
+  padding: 5px 9px;
+  border-radius: 7px;
+}
+.dash-selector:hover,
+.dash-filter:hover,
+.dash-card-menu-trigger:hover {
+  background: #2a2a2d;
+  color: white;
+}
+.dash-picker-menu {
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  text-align: left;
+}
+.dash-picker-menu .menu-list > button > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.dash-picker-menu small {
+  display: block;
+  margin-top: 3px;
+}
+.dash-equity-slot {
+  height: 100px;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  margin: 8px 0 6px;
+  color: #69696e;
+}
+.dash-equity-slot span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+}
+.balance-area.dash-populated .home-actions {
+  margin-top: 8px;
+}
+.dash-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+}
+.dash-filter {
+  padding: 5px 8px;
+  border-radius: 6px;
+}
+.dash-filter-menu {
+  min-width: 150px;
+  padding: 12px;
+  text-align: left;
+  font-size: 13px;
+}
+.dash-filter-menu label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+}
+.dash-filter-menu input {
+  accent-color: #13ba88;
+}
+.dash-card {
+  background: #161618;
+  border: 1px solid #2d2d30;
+  border-radius: 9px;
+  min-width: 0;
+}
+.dash-card.dash-open {
+  z-index: 4;
+}
+.dash-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  height: 100%;
+  padding: 13px 14px;
+  color: inherit;
+}
+.dash-kind,
+.dash-values,
+.dash-goal > div,
+.dash-copied {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.dash-kind {
+  font-size: 12px;
+  font-weight: 600;
+  color: #d6d6da;
+}
+.dash-kind em {
+  font-weight: 600;
+  line-height: 1.5;
+  font-size: 9px;
+  font-style: normal;
+  border-radius: 4px;
+  background: #303036;
+  color: #bbbcc4;
+  padding: 1px 4px;
+}
+.dash-name {
+  font-size: 14px;
+  font-weight: 580;
+  letter-spacing: -0.02em;
+  padding-right: 15px;
+}
+.dash-values,
+.dash-goal > div {
+  justify-content: space-between;
+}
+.dash-values b {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.dash-values small,
+.dash-goal {
+  font-size: 11px;
+}
+.dash-goal {
+  margin-top: 2px;
+  color: #a5a5ad;
+}
+.dash-goal progress {
+  display: block;
+  border: 0;
+  width: 100%;
+  height: 3px;
+  border-radius: 4px;
+  overflow: hidden;
+  appearance: none;
+  margin-top: 5px;
+  background: #323236;
+}
+.dash-goal progress::-webkit-progress-bar {
+  background: #323236;
+}
+.dash-goal progress::-webkit-progress-value {
+  background: #55c694;
+}
+.dash-card-menu-trigger {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  padding: 3px;
+  border-radius: 5px;
+}
+.dash-card-menu {
+  min-width: 175px;
+  top: 28px;
+  right: 4px;
+}
+.dash-card-menu .menu-list > :is(a, button) {
+  justify-content: flex-start;
+  gap: 8px;
+}
+.dash-copied {
+  padding: 2px 5px;
+  position: absolute;
+  right: 5px;
+  top: 7px;
+  background: #222a27;
+  color: #91c7b4;
+  border-radius: 5px;
+  pointer-events: none;
+}
+.home-screen .balance-area.dash-populated {
+  padding-top: 16px;
+}
+.dash-selector {
+  background: #202022;
+  border-radius: 999px;
+  padding: 9px 12px;
+  font-size: 14px;
+}
+.dash-selector > svg:first-child {
+  display: none;
+}
+.home-screen .dash-picker {
+  margin-bottom: 14px;
+}
+.home-screen .dash-list-header {
+  margin-bottom: 15px;
+}
+.dash-card {
+  background: #202022;
+  border-color: #262629;
+  border-radius: 7px;
+}
+.dash-card-body {
+  position: relative;
+  overflow: hidden;
+  min-height: 122px;
+  padding: 11px 12px;
+  gap: 0;
+}
+.dash-kind {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  gap: 7px;
+}
+.dash-mark {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  background: url('/brand/aurgate.svg') center / 225% no-repeat;
+  border-radius: 6px;
+  mix-blend-mode: lighten;
+}
+.dash-kind em {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: transparent;
+  padding: 0;
+  color: #a6a6ac;
+  font-size: 9px;
+}
+.dash-name {
+  margin-bottom: 2px;
+  font-size: 14px;
+}
+.dash-values b {
+  font-size: 14px;
+  font-weight: 400;
+  color: #aaaab0;
+}
+.dash-values small {
+  font-size: 14px;
+  color: #eee;
+  font-weight: 500;
+}
+.dash-goal {
+  margin-top: auto;
+  padding-top: 10px;
+  color: #aaaab0;
+  font-size: 13px;
+}
+.dash-goal progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  margin: 0;
+}
+.dash-filter-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.dash-filter {
+  padding: 0 4px;
+}
+.dash-filter > span {
+  display: none;
+}
+.dash-view-all,
+.dash-mobile-line {
+  display: none;
+}
+.dash-sheet-grid {
+  display: grid;
+  gap: 9px;
+  padding: 14px;
+}
+.dash-sheet-grid > .dash-card {
+  min-height: 125px;
+}
+@media (max-width: 860px) {
+  .home-screen .dash-picker {
+    display: none;
+  }
+  .home-screen .dash-list-header {
+    margin-bottom: 15px;
+  }
+  .home-screen .home-accounts {
+    padding-inline: 16px;
+  }
+  .home-screen .balance-area.dash-populated {
+    padding-top: 15px;
+  }
+  .home-screen .dash-populated .home-actions {
+    margin-top: 11px;
+  }
+  .home-screen .dash-populated .dash-equity-slot {
+    height: 108px;
+  }
+  .home-screen .home-accounts {
+    padding-top: 34px;
+  }
+  .dash-view-all {
+    display: inline-grid;
+    place-items: center;
+    background: none;
+    border: 0;
+    padding: 3px;
+    color: #eeeeef;
+  }
+  .home-screen .account-tiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(136px, 100%), 1fr));
+    gap: 8px;
+  }
+  .home-screen .account-tiles > * {
+    width: 100%;
+    min-width: 0;
+    min-height: 124px;
+  }
+  .account-tiles .dash-card-body {
+    padding: 11px;
+    min-height: 122px;
+  }
+  .account-tiles .dash-kind {
+    justify-content: space-between;
+    margin-bottom: 13px;
+  }
+  .account-tiles .dash-kind .dash-allocation,
+  .account-tiles .dash-name,
+  .account-tiles .dash-values small,
+  .account-tiles .dash-goal > div > span:first-child,
+  .account-tiles .dash-card-menu-trigger {
+    display: none;
+  }
+  .account-tiles .dash-mobile-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #eee;
+  }
+  .account-tiles .dash-mobile-line b {
+    font-weight: 500;
+  }
+  .account-tiles .dash-goal > div {
+    justify-content: flex-end;
+  }
+}

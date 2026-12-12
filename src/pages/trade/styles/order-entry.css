@@ -1,0 +1,264 @@
+.tt-order > form {
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+}
+.tt-order-tools {
+  display: flex;
+  align-items: stretch;
+  gap: 4px;
+}
+.tt-order-tools > button,
+.tt-order-tools > select,
+.tt-order-tools > a {
+  flex: auto;
+  display: grid;
+  min-width: 0;
+  place-content: center;
+  padding: 6px 2px;
+  font-size: 11px;
+  border-radius: 4px;
+  background: #2c2c30;
+  text-align: center;
+}
+.tt-order-tools > a {
+  flex: none;
+  width: 27px;
+}
+.tt-sides {
+  display: flex;
+  padding: 4px;
+  margin-top: 3px;
+  gap: 2px;
+  border-radius: 9px;
+  background: #111113;
+}
+.tt-sides button {
+  width: 50%;
+  min-height: 30px;
+  font-size: 11px;
+  color: #aaa;
+  font-weight: 600;
+}
+.tt-sides .side-Buy[aria-pressed='true'] {
+  color: #6dd592;
+  background: #193425;
+}
+.tt-sides .side-Sell[aria-pressed='true'] {
+  color: #fb90a3;
+  background: #472430;
+}
+.tt-size-box {
+  display: grid;
+  place-content: center;
+  gap: 6px;
+  text-align: center;
+  min-height: 100px;
+}
+.tt-size-box > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tt-size-box input {
+  min-width: 0;
+  background: none;
+  border: 0;
+  outline-offset: 1px;
+  color: #eee;
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+.tt-size-box input::placeholder {
+  color: #8b8b92;
+}
+.tt-size-box button {
+  color: #a5a5ad;
+  display: inline-flex;
+  gap: 3px;
+  align-items: center;
+  font-weight: 600;
+  font-size: 20px;
+  padding: 2px;
+}
+.tt-size-box small {
+  color: var(--tt-muted);
+}
+.tt-input-row,
+.tt-targets label,
+.tt-modal-form label {
+  display: grid;
+  gap: 4px;
+  color: var(--tt-muted);
+}
+.tt-input-row input,
+.tt-targets input,
+.tt-modal-form input:not([type='range']),
+.tt-modal-form select,
+.tt-account-foot select {
+  color: #eee;
+  background: #29292c;
+  border: 1px solid #37373b;
+  border-radius: 4px;
+  padding: 5px;
+  min-width: 0;
+  width: 100%;
+}
+.tt-targets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.tt-modal-form {
+  display: grid;
+  gap: 12px;
+}
+.tt-modal-form input[type='range'] {
+  width: 100%;
+}
+.tt-size-slider {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.tt-size-slider > input {
+  flex: 1;
+  accent-color: #a0a0a8;
+  width: 15px;
+}
+.tt-size-slider label,
+.tt-size-slider button {
+  color: #bbb;
+  border-radius: 4px;
+  padding: 4px;
+  background: #2c2c30;
+  font-size: 10px;
+}
+.tt-size-slider label input {
+  width: 25px;
+  background: none;
+  border: 0;
+  color: inherit;
+  text-align: right;
+}
+.tt-root input[type='number'] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.tt-root input[type='number']::-webkit-inner-spin-button,
+.tt-root input[type='number']::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+.tt-lines {
+  margin: 0;
+  display: grid;
+  gap: 4px;
+  font-size: 11px;
+}
+.tt-lines > div {
+  display: flex;
+  gap: 5px;
+  justify-content: space-between;
+  align-items: center;
+}
+.tt-lines dt {
+  color: var(--tt-muted);
+}
+.tt-lines dd {
+  margin: 0;
+  text-align: right;
+}
+.tt-lines dd button {
+  padding: 0;
+  font-size: inherit;
+}
+.tt-book-content > .tt-lines {
+  padding: 12px;
+  gap: 12px;
+}
+.tt-toggle {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  border-radius: 6px;
+  background: #2c2c30;
+  padding: 8px;
+  font-size: 11px;
+}
+.tt-toggle input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border: 1px solid #47474a;
+  border-radius: 50%;
+  background: #363639;
+  margin: 0;
+}
+.tt-toggle input:checked {
+  background: #59c18d;
+  box-shadow: inset 0 0 0 3px #163f2a;
+}
+.tt-root .tt-submit {
+  text-align: center;
+  display: grid;
+  place-content: center;
+  min-height: 40px;
+  border-radius: 7px;
+  background: #f3f3f3;
+  color: #111;
+  font-weight: 650;
+  font-size: 11px;
+}
+.tt-submit.side-Buy {
+  background: #54cc8c;
+}
+.tt-submit.side-Sell {
+  background: #ee889e;
+}
+.tt-estimates {
+  margin-top: 18px;
+}
+.tt-account-foot {
+  margin-top: auto;
+  border-top: 1px solid var(--tt-edge);
+  padding: 12px;
+}
+.tt-account-value {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 10px;
+  padding: 0 0 10px;
+  border-bottom: 1px solid var(--tt-edge);
+}
+.tt-account-value span {
+  color: var(--tt-muted);
+  font-size: 11px;
+}
+.tt-account-value span:last-child {
+  text-align: right;
+}
+.tt-account-value strong {
+  display: block;
+  color: white;
+  font-size: 13px;
+  font-weight: 550;
+}
+.tt-account-foot select {
+  margin-bottom: 10px;
+}
+
+.tt-root .tt-submit.side-Buy:disabled {
+  background: #44cf79;
+  opacity: 1;
+  color: #142a1e;
+}
+.tt-root .tt-submit.side-Sell:disabled {
+  background: #ee889e;
+  opacity: 1;
+  color: #37212b;
+}
+.tt-root .tt-size-box input {
+  padding: 0;
+  min-width: 1.3ch;
+}

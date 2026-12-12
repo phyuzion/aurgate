@@ -1,0 +1,58 @@
+.record-frame {
+  inline-size: 100%;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+.record-frame:not(.records-compact) > table {
+  width: 100%;
+  table-layout: fixed;
+  min-width: 0;
+}
+.record-frame:not(.records-compact) > table :is(th, td) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.record-frame:not(.records-compact) .record-sort { display: none; }
+.record-frame.records-compact > table,
+.record-frame.records-compact > table > tbody {
+  display: block;
+  min-width: 0;
+  width: 100%;
+}
+.record-frame.records-compact > table > thead {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.record-frame.records-compact thead:has(button) { display: none; }
+.record-frame.records-compact tbody > tr {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(132px, 100%), 1fr));
+  gap: 8px 12px;
+  padding: 12px;
+  border-block-end: 1px solid var(--line);
+}
+.record-frame.records-compact tbody > tr > td {
+  display: block;
+  min-width: 0;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.record-frame.records-compact td[data-label]:before {
+  content: attr(data-label);
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+  margin-bottom: 2px;
+}
+.record-frame.records-compact td[colspan] { grid-column: 1 / -1; }
+.record-frame.records-compact tbody .table-empty { padding: 12px 0; text-align: center; }

@@ -1,0 +1,159 @@
+.tt-book-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+.tt-book-tools {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 36px;
+  gap: 3px;
+  padding: 3px 6px;
+  font-size: 10px;
+}
+.tt-view-picker {
+  display: flex;
+  background: #131315;
+  border-radius: 5px;
+  padding: 2px;
+}
+.tt-view-picker button {
+  padding: 4px;
+}
+.tt-view-picker button[aria-pressed='true'] {
+  background: #333338;
+}
+.book-icon {
+  display: block;
+  width: 9px;
+  height: 10px;
+  background: linear-gradient(to bottom, #fa7a93 0 45%, transparent 45% 55%, #62c798 55%);
+  mask-image: repeating-linear-gradient(to bottom, #000 0 2px, transparent 2px 3px);
+}
+.book-icon.type-1 {
+  background: linear-gradient(to right, #fa7a93 0 45%, transparent 45% 55%, #62c798 55%);
+}
+.book-icon.type-2 {
+  background: #fa7a93;
+}
+.book-icon.type-3 {
+  background: #62c798;
+}
+.tt-book-head,
+.tt-level,
+.tt-print {
+  display: grid;
+  grid-template-columns: 1.06fr 1fr 1fr;
+  align-items: center;
+  text-align: right;
+  gap: 3px;
+}
+.tt-book-head {
+  padding: 7px 9px;
+  flex: none;
+  color: var(--tt-muted);
+  font-size: 11px;
+}
+.tt-book-head span:first-child,
+.tt-level span:first-child,
+.tt-print span:first-child {
+  text-align: left;
+}
+.tt-book-body {
+  flex: 1;
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+}
+.tt-levels {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+.tt-root .tt-level {
+  flex: 1;
+  color: #c3c3c9;
+  min-height: 10px;
+  border-radius: 0;
+  padding: 0 9px;
+  font-size: 10px;
+  line-height: 1.13;
+  background: linear-gradient(to left, var(--shade) var(--fill), transparent var(--fill));
+}
+.tt-level:hover {
+  outline: 1px solid #666;
+}
+.tt-levels.asks {
+  --shade: #4b2b34;
+  --side: var(--tt-red);
+}
+.tt-levels.bids {
+  --shade: #223e30;
+  --side: var(--tt-green);
+}
+.tt-level span:first-child {
+  color: var(--side);
+}
+.tt-book-body.view-1 {
+  flex-direction: row;
+}
+.tt-book-body.view-1 .tt-level {
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  padding: 0 3px;
+}
+.tt-book-body.view-1 .tt-level span:last-child {
+  display: none;
+}
+.tt-spread {
+  display: flex;
+  justify-content: space-between;
+  padding: 7px 5px;
+  flex: none;
+  font-size: 10px;
+  color: #eee;
+}
+.tt-imbalance {
+  display: flex;
+  margin: 7px 6px;
+  font-size: 9px;
+  border-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.tt-imbalance span {
+  flex: 0.46;
+  background: #253e31;
+  color: var(--tt-green);
+  padding: 1px 4px;
+}
+.tt-imbalance span + span {
+  flex: 0.54;
+  text-align: right;
+  background: #432830;
+  color: var(--tt-red);
+}
+.tt-split {
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+  border-top: 1px solid var(--tt-edge);
+}
+.tt-split > strong {
+  display: block;
+  padding: 5px 8px;
+  background: #151517;
+}
+.tt-print {
+  padding: 6px 8px;
+  font-size: 10px;
+}
+.tt-print span:last-child {
+  color: var(--tt-muted);
+}

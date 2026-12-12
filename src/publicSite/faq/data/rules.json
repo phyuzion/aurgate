@@ -1,0 +1,327 @@
+{
+  "path": "/faq/rules",
+  "name": "Trading Rules",
+  "description": "Understand all the rules and limits.",
+  "groups": [
+    {
+      "name": "",
+      "articles": [
+        {
+          "id": "rules-0",
+          "slug": "what-are-the-different-trading-rules",
+          "displayOrder": 0,
+          "question": "What are the different trading rules?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Compare the profit target, daily loss limit and maximum drawdown for each product in Buy Challenge."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-1",
+          "slug": "how-can-i-view-drawdown-and-daily-loss-limits",
+          "displayOrder": 1,
+          "question": "How can I view the maximum daily loss and maximum drawdown limits?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Select an account and open Analytics. The account status panel displays the applicable limits."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-2",
+          "slug": "what-is-the-max-daily-loss-evaluation",
+          "displayOrder": 2,
+          "question": "What is the maximum daily loss limit in the AURGATE evaluation?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The free trial uses 3%. Other plans vary by product and some have an optional daily limit."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-3",
+          "slug": "what-is-the-max-drawdown-evaluation",
+          "displayOrder": 3,
+          "question": "What is the maximum drawdown limit in the AURGATE evaluation?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The trial has a 6% overall drawdown limit. Use the comparison table to check each plan before starting."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-4",
+          "slug": "what-are-the-trading-fees",
+          "displayOrder": 4,
+          "question": "What are the trading fees in the AURGATE evaluation?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Sample market entries are charged 0.045% and limit fills 0.015%. Fees are deducted from simulated equity."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-5",
+          "slug": "what-happens-if-i-exceed-daily-loss-or-drawdown",
+          "displayOrder": 5,
+          "question": "What happens if I exceed the maximum daily loss or drawdown limit?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Reaching a loss boundary would end the evaluation under the example rules. The simulator does not enforce every live risk rule."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-6",
+          "slug": "what-trading-practices-are-prohibited",
+          "displayOrder": 6,
+          "question": "What trading practices are prohibited during the AURGATE evaluation?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Use the demo for individual practice. There is no access to other traders’ accounts or live liquidity."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-7",
+          "slug": "what-are-the-rules-for-hedging-and-copy-trading",
+          "displayOrder": 7,
+          "question": "What are the rules for hedging and copy trading?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Orders are local to the selected account. The simulator does not mirror another user’s trades."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-8",
+          "slug": "can-i-purchase-multiple-evaluations",
+          "displayOrder": 8,
+          "question": "Can I purchase multiple AURGATE evaluations?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Yes. Add a plan to the demo cart or start a new trial. Use the account menu to switch between them."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-9",
+          "slug": "what-is-the-max-position-size",
+          "displayOrder": 9,
+          "question": "What is the maximum position size?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Available equity, leverage, existing orders and the selected market affect the permitted size. Review the order estimate before submitting."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-10",
+          "slug": "are-bots-and-ai-agents-supported",
+          "displayOrder": 10,
+          "question": "Are bots and AI agents supported?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The developer page is a sandbox for exploring sample requests. It does not execute bots."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-11",
+          "slug": "what-is-the-difference-between-1-step-and-2-step",
+          "displayOrder": 11,
+          "question": "What is the difference between 1-Step and 2-Step evaluations?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "A one-step plan has one profit target. A two-step plan includes two successive targets listed in the comparison table."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-12",
+          "slug": "is-the-evaluation-fee-refundable",
+          "displayOrder": 12,
+          "question": "Is the evaluation fee refundable?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Prices are examples only. Checkout never charges a card or wallet."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-13",
+          "slug": "what-are-the-account-sizes-and-fees",
+          "displayOrder": 13,
+          "question": "What are the account sizes and fees?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Select a size between $5K and $200K to see which plans and fees apply. Demo is free."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-14",
+          "slug": "what-happens-after-a-breach",
+          "displayOrder": 14,
+          "question": "What happens if my account is breached?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "A breach ends the example evaluation. You can return to the challenge catalogue to start a fresh trial."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-15",
+          "slug": "what-is-ab-booking",
+          "displayOrder": 15,
+          "question": "What is A/B booking and how does AURGATE handle trade execution?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "A/B booking describes how risk is managed by a broker. Here all orders remain inside the browser and none are routed externally."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-16",
+          "slug": "can-i-use-a-vpn",
+          "displayOrder": 16,
+          "question": "Can I use a VPN while trading?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "This preview uses browser storage. Changing network or VPN will not move your saved accounts to another device."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-17",
+          "slug": "what-is-the-minimum-age",
+          "displayOrder": 17,
+          "question": "What is the minimum age requirement?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The demo does not open financial accounts or onboard customers. No identity information is required."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-18",
+          "slug": "what-are-the-trading-hours",
+          "displayOrder": 18,
+          "question": "What are the trading hours?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Trading Hours in the terminal illustrates market sessions. Sample orders are available even outside those hours."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-19",
+          "slug": "am-i-trading-in-a-live-environment",
+          "displayOrder": 19,
+          "question": "Am I trading in a live environment?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "No. Prices, accounts, orders and rewards are simulated."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules-20",
+          "slug": "do-payouts-affect-my-daily-loss-limit",
+          "displayOrder": 20,
+          "question": "Do payouts affect my daily loss limit?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The daily loss indicator uses your simulated trading results. Review account status after any balance change."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

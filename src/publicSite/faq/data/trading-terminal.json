@@ -1,0 +1,207 @@
+{
+  "path": "/faq/trading-terminal",
+  "name": "Trading Terminal",
+  "description": "How the simulated trading terminal works.",
+  "groups": [
+    {
+      "name": "General",
+      "articles": [
+        {
+          "id": "trading-terminal-0",
+          "slug": "what-assets-are-available",
+          "displayOrder": 0,
+          "question": "What assets are available to trade?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Check the market selector for tradable examples across crypto, equity, indices, rates and commodities."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trading-terminal-1",
+          "slug": "how-quickly-new-assets-added",
+          "displayOrder": 1,
+          "question": "How quickly do you add new assets to trade?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The catalogue is a fixed demo snapshot. It receives no automatic listings."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trading-terminal-2",
+          "slug": "what-are-the-fees",
+          "displayOrder": 2,
+          "question": "What are the fees?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Simulated market fills use 0.045% and limit fills use 0.015% of notional size."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paper Trading",
+      "articles": [
+        {
+          "id": "trading-terminal-3",
+          "slug": "is-the-orderbook-real",
+          "displayOrder": 3,
+          "question": "Is the orderbook real?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The order book is generated locally. Its rows demonstrate price, size and cumulative volume."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trading-terminal-4",
+          "slug": "how-does-order-matching-work",
+          "displayOrder": 4,
+          "question": "How does order matching work in the simulated environment?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Market orders use the selected sample quote. Open limit orders can be filled manually or cancelled."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trading-terminal-5",
+          "slug": "how-do-market-orders-fill",
+          "displayOrder": 5,
+          "question": "How do market orders fill?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Enter an amount, select Buy or Sell and submit the market order. Check Positions and Trade History for its result."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trading-terminal-6",
+          "slug": "how-do-limit-orders-work",
+          "displayOrder": 6,
+          "question": "How do limit orders work?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Choose Limit, enter the price and size, then submit. The order stays in Open Orders until cancelled or filled in the demo."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trading-terminal-7",
+          "slug": "is-slippage-realistic",
+          "displayOrder": 7,
+          "question": "Is slippage realistic?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Execution costs are illustrative. There is no connection to a live exchange."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trading-terminal-8",
+          "slug": "what-happens-low-liquidity",
+          "displayOrder": 8,
+          "question": "What happens if there is not enough liquidity to fill my order?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The simulator checks order size and margin, but does not model all liquidity limits."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trading-terminal-9",
+          "slug": "is-orderbook-data-delayed",
+          "displayOrder": 9,
+          "question": "Is the orderbook data delayed?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The order book is synthetic. It does not show a delayed or real-time exchange feed."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "General",
+      "articles": [
+        {
+          "id": "trading-terminal-10",
+          "slug": "where-does-the-pricing-and-orderbook-come-from",
+          "displayOrder": 10,
+          "question": "Where does the pricing and orderbook come from?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Sample quotes are stored locally and the displayed depth is generated around the reference price."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Live Trading",
+      "articles": [
+        {
+          "id": "trading-terminal-11",
+          "slug": "live-trading-coming-soon",
+          "displayOrder": 11,
+          "question": "When is live trading coming?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "This release is for simulation only. No live trading date has been announced."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

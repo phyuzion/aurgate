@@ -1,0 +1,95 @@
+@media (max-width: 860px) {
+  .tt-root,
+  .tt-mirror,
+  .tt-extended,
+  .tt-extended.tt-mirror {
+    height: auto;
+    min-height: calc(100dvh - 56px);
+    grid-template-columns: minmax(0, 1fr) minmax(200px, 0.6fr);
+    grid-template-rows: 440px auto auto 22px;
+    grid-template-areas: 'chart book' 'order order' 'activity activity' 'foot foot';
+  }
+  .tt-order {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .tt-account-foot {
+    margin: 0;
+    border-top: 0;
+    border-left: 1px solid var(--tt-edge);
+  }
+  .tt-estimates {
+    margin-top: 4px;
+  }
+  .tt-activity {
+    min-height: 190px;
+  }
+}
+@media (max-width: 540px) {
+  .tt-root,
+  .tt-mirror,
+  .tt-extended,
+  .tt-extended.tt-mirror {
+    padding-inline: 5px;
+    gap: 5px;
+    grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+    grid-template-rows: 280px auto minmax(175px, auto) 20px;
+    grid-template-areas: 'chart chart' 'book order' 'activity activity' 'foot foot';
+  }
+  .tt-chart {
+    gap: 4px;
+  }
+  .tt-strip {
+    min-height: 46px;
+  }
+  .tt-strip > div,
+  .tt-strip > button {
+    padding: 0 9px;
+  }
+  .tt-order {
+    display: flex;
+  }
+  .tt-account-foot {
+    margin-top: auto;
+    border-left: 0;
+    border-top: 1px solid var(--tt-edge);
+    padding: 7px;
+  }
+  .tt-order > form {
+    padding: 6px;
+    gap: 6px;
+  }
+  .tt-account-foot select {
+    font-size: 10px;
+  }
+  .tt-order-tools > button,
+  .tt-order-tools > select {
+    font-size: 10px;
+  }
+  .tt-book-tools {
+    flex-wrap: wrap;
+  }
+  .tt-levels .tt-level {
+    font-size: 9px;
+    padding-inline: 3px;
+  }
+  .tt-book-head {
+    font-size: 9px;
+    padding: 6px 3px;
+  }
+  .tt-book .tt-tool {
+    width: 17px;
+  }
+  .tt-size-box {
+    min-height: 68px;
+  }
+  .tt-root .tt-lines {
+    font-size: 10px;
+  }
+  .tt-sides button {
+    font-size: 10px;
+  }
+  .tt-root .tt-lines dd {
+    overflow-wrap: anywhere;
+  }
+}

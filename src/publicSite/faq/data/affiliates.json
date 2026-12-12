@@ -1,0 +1,72 @@
+{
+  "path": "/faq/affiliates",
+  "name": "Affiliates",
+  "description": "Info about the AURGATE affiliate program.",
+  "groups": [
+    {
+      "name": "",
+      "articles": [
+        {
+          "id": "affiliates-0",
+          "slug": "can-anyone-become-an-affiliate",
+          "displayOrder": 0,
+          "question": "Can anyone become an affiliate?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Open Settings → Referrals for a preview of the referral dashboard. No public affiliate program is active."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "affiliates-1",
+          "slug": "what-are-the-benefits-of-being-an-affiliate",
+          "displayOrder": 1,
+          "question": "What are the benefits of being an affiliate?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The referral view illustrates how commission and activity would be tracked. The demo does not pay commissions."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "affiliates-2",
+          "slug": "when-do-i-get-paid-can-i-withdraw-anytime",
+          "displayOrder": 2,
+          "question": "When do I get paid? Can I withdraw anytime?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "All commission entries are examples. They cannot be withdrawn."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "affiliates-3",
+          "slug": "do-i-need-to-complete-kyc-restricted-countries",
+          "displayOrder": 3,
+          "question": "Do I need to complete KYC? Are there restricted countries?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "No identity documents or address details are needed to try the demo."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

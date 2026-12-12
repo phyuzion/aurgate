@@ -1,0 +1,192 @@
+{
+  "path": "/faq/transparency",
+  "name": "Transparency",
+  "description": "How we operate openly and what you can verify.",
+  "groups": [
+    {
+      "name": "",
+      "articles": [
+        {
+          "id": "transparency-0",
+          "slug": "how-can-i-verify-the-slippage",
+          "displayOrder": 0,
+          "question": "How can I verify the slippage?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Compare submitted and filled prices in order history. These are demo prices and cannot be verified against an exchange."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-1",
+          "slug": "what-is-the-transparency-dashboard",
+          "displayOrder": 1,
+          "question": "What is the transparency dashboard?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The demo report explains which parts of the platform are simulated and shows sample account activity."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-2",
+          "slug": "what-data-is-shown-on-the-dashboard",
+          "displayOrder": 2,
+          "question": "What data is shown on the dashboard?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "It includes the account count, simulated balance and closed positions saved in this browser."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-3",
+          "slug": "why-do-you-share-this-data",
+          "displayOrder": 3,
+          "question": "Why do you share this data publicly?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The report lets you reconcile changes in equity and practice orders. No user data is published."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-4",
+          "slug": "is-the-data-real-time",
+          "displayOrder": 4,
+          "question": "Is the data real-time?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The report reflects locally saved data when opened. There is no public live feed."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-5",
+          "slug": "what-is-the-slippage-chart",
+          "displayOrder": 5,
+          "question": "What does the slippage chart show?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Slippage is the difference between intended and executed price. Any displayed values are illustrative."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-6",
+          "slug": "what-is-the-pass-rate",
+          "displayOrder": 6,
+          "question": "What is the pass rate?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "A pass rate would divide successful evaluations by completed ones. The demo is not a statistical sample."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-7",
+          "slug": "what-is-the-ab-booking-model",
+          "displayOrder": 7,
+          "question": "What is the A/B booking model?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Brokers may route risk externally or keep it internally. This demo never sends orders to a broker."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-8",
+          "slug": "what-is-the-platform-revenue",
+          "displayOrder": 8,
+          "question": "What is the platform revenue?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "There is no revenue from simulated checkout or trading."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-9",
+          "slug": "what-is-the-aggregated-paper-trading-pnl",
+          "displayOrder": 9,
+          "question": "What is the aggregated paper trading P&L of traders?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Paper P&L is the combined outcome of simulated trades after fees. It cannot be withdrawn."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-10",
+          "slug": "how-can-i-view-your-payouts",
+          "displayOrder": 10,
+          "question": "How can I view your payouts?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Open Settings → Payouts to see your simulated requests, or the leaderboard for sample rankings."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transparency-11",
+          "slug": "do-i-trade-on-a-live-environment",
+          "displayOrder": 11,
+          "question": "Do I trade on a live environment?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "No. All executions are simulated on this device."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

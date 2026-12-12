@@ -1,0 +1,80 @@
+.tt-select-market {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tt-select-market i {
+  font-size: 9px;
+  background: #16402d;
+  color: #69cf91;
+  font-style: normal;
+  border-radius: 4px;
+  padding: 1px 4px;
+}
+.tt-strip .tt-coin {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  place-content: center;
+  background: #ed941d;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+.tt-strip .coin-blue {
+  background: #3179c2;
+}
+.tt-strip .coin-lilac {
+  background: #8068c7;
+}
+.tt-strip .coin-mint {
+  background: #3a9e7d;
+}
+.tt-up {
+  color: var(--tt-green);
+}
+.tt-down {
+  color: var(--tt-red);
+}
+.tt-chart-shell {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.tt-chart-periods {
+  display: flex;
+  padding: 5px 8px;
+  gap: 4px;
+}
+.tt-chart-periods button {
+  padding: 3px 6px;
+  color: var(--tt-muted);
+  font-size: 11px;
+}
+.tt-chart-periods button[aria-pressed='true'] {
+  color: white;
+  background: #303034;
+}
+.tt-root .chart-slot {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  color: #99999f;
+  background: #1c1c1f;
+}
+.tt-root .chart-slot::before {
+  background: repeating-linear-gradient(to right, transparent 0 87px, #ffffff05 87px 88px);
+}
+.tt-root .chart-slot > div {
+  color: #93939d;
+  border: none;
+  background: none;
+}
+.tt-root .chart-slot strong,
+.tt-root .chart-slot span {
+  color: #aaaab1;
+}

@@ -1,0 +1,132 @@
+{
+  "path": "/faq/getting-started",
+  "name": "Getting Started",
+  "description": "New to AURGATE? Start here.",
+  "groups": [
+    {
+      "name": "",
+      "articles": [
+        {
+          "id": "getting-started-0",
+          "slug": "what-is-aurgate",
+          "displayOrder": 0,
+          "question": "What is AURGATE?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "AURGATE is an interactive trading simulator. Explore a challenge, place practice orders and review your performance without a deposit."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "getting-started-1",
+          "slug": "what-makes-aurgate-different",
+          "displayOrder": 1,
+          "question": "What makes AURGATE different from other prop firms?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "The demo opens with three sample accounts. You can compare a trial, an evaluation and a funded simulation from the same dashboard."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "getting-started-2",
+          "slug": "can-anyone-be-funded",
+          "displayOrder": 2,
+          "question": "Can anyone be funded?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Funding is a simulated account stage. You can explore that stage with the sample Max account. There is no application for real capital."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "getting-started-3",
+          "slug": "can-i-trade-crypto-equities-and-commodities",
+          "displayOrder": 3,
+          "question": "Can I trade crypto, equities, and commodities?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Open the market picker in Trade to explore the available demo instruments. The public directory also contains read-only examples."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "getting-started-4",
+          "slug": "whats-the-vision-for-aurgate",
+          "displayOrder": 4,
+          "question": "What's the vision for AURGATE?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Practice risk management with a visible daily loss limit, a profit target and a record of each order."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "getting-started-5",
+          "slug": "whats-the-free-trial",
+          "displayOrder": 5,
+          "question": "What's the free trial?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Choose Buy Challenge → Demo → Start Demo. A new account starts with 5,000 simulated USDC and has no fee or payout eligibility."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "getting-started-6",
+          "slug": "what-happens-if-my-kyc-is-rejected",
+          "displayOrder": 6,
+          "question": "What happens if my KYC is rejected?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "Identity checks are simulated in Settings. Do not submit identity documents, passwords or wallet secrets."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "getting-started-7",
+          "slug": "does-aurgate-offer-refunds",
+          "displayOrder": 7,
+          "question": "Does AURGATE offer refunds on evaluations?",
+          "updatedAt": "2026-12-12",
+          "body": [
+            {
+              "tag": "p",
+              "children": [
+                "No payment is collected at checkout, so no refund is required."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
